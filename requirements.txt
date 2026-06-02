@@ -1,0 +1,14 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+uvloop==0.19.0
+pydantic==2.7.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.0
+xgboost==2.0.3
+openpyxl==3.1.2
+joblib==1.4.2
+sentence-transformers==3.0.1
+streamlit==1.35.0
+plotly==5.22.0
+python-multipart==0.0.9
